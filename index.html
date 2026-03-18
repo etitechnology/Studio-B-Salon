@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Studio B Salon | San Clemente's Premier Hair &amp; Beauty Destination</title>
+<!-- Google Fonts: Manrope & Serif for sophistication -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#ee2b5b', // Theme Custom Color
+              light: '#fdf2f4',
+              rose: '#fbe7ea',
+            }
+          },
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          borderRadius: {
+            'custom': '8px', // ROUND_EIGHT
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-styling">
+    .serif-heading { font-family: 'Playfair Display', serif; }
+    .btn-transition { transition: all 0.3s ease; }
+    .glass-effect { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-sans selection:bg-brand selection:text-white">
+<!-- BEGIN: Navigation -->
+<nav class="fixed top-0 w-full z-50 glass-effect border-b border-brand-rose" data-purpose="main-navigation">
+<div class="max-container mx-auto px-6 py-4 flex justify-between items-center max-w-7xl">
+<div class="text-2xl font-bold tracking-tighter text-brand serif-heading">STUDIO B</div>
+<div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+<a class="hover:text-brand transition-colors" href="#services">Services</a>
+<a class="hover:text-brand transition-colors" href="#gallery">Gallery</a>
+<a class="hover:text-brand transition-colors" href="#about">About</a>
+<a class="hover:text-brand transition-colors" href="#booking">Contact</a>
+</div>
+<a class="bg-brand text-white px-6 py-2 rounded-custom font-semibold text-sm hover:opacity-90 transition-opacity btn-transition" href="#booking">BOOK NOW</a>
+</div>
+</nav>
+<!-- END: Navigation -->
+<!-- BEGIN: Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden" data-purpose="hero-section" id="hero">
+<div class="absolute inset-0">
+<img alt="Modern Salon Interior" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhZwFWMG-rcbhBfFkliF4ISv4YI1oQ0txVjXxamrOQi5CG3zNhW61lqY-zNraEdLFqlNSwDpa4zaW5x5jOjap06j62O4MiVRUaNHyyIBr_stVEU555ZuLuMw-r6dTH9fAZPO-GwNyGlo3usng3s_87bi9EK6DNHW3h1anB2kD2e3UGM_60r2YCxGCo2YIoOIv_AWkUqMplEB67PXJaYEh4K_q_8JWm_oGjZiz5epTJkqd9FnXZXQ-FLcCi3ESrsCpLSzblWzEC2j8"/>
+<div class="absolute inset-0 bg-black/30"></div>
+</div>
+<div class="relative z-10 text-center text-white px-6 max-w-4xl">
+<h1 class="text-5xl md:text-7xl serif-heading mb-6 drop-shadow-lg">Elevate Your Natural Beauty at Studio B Salon</h1>
+<p class="text-lg md:text-xl mb-10 font-light tracking-wide max-w-2xl mx-auto drop-shadow-md">
+        San Clemente's Premier Destination for Hair, Nails, and Skincare.
+      </p>
+<a class="inline-block bg-white text-brand px-10 py-4 rounded-custom font-bold uppercase tracking-widest hover:bg-brand-rose transition-colors duration-300" href="#booking">
+        Book an Appointment
+      </a>
+</div>
+</section>
+<!-- END: Hero Section -->
+<!-- BEGIN: Services Grid -->
+<section class="py-24 bg-brand-light" data-purpose="services-grid" id="services">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl serif-heading text-gray-900 mb-4">Our Services</h2>
+<div class="h-1 w-20 bg-brand mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<!-- Hair Category -->
+<div class="bg-white p-8 rounded-custom shadow-sm border border-brand-rose hover:shadow-md transition-shadow">
+<div class="mb-6 flex justify-center">
+<svg class="w-12 h-12 text-brand" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg>
+</div>
+<h3 class="text-2xl font-semibold mb-6 text-center border-b border-brand-rose pb-4">Hair</h3>
+<ul class="space-y-4 text-gray-600 text-center">
+<li>Cuts &amp; Styling</li>
+<li>Color, Highlights &amp; Lowlights</li>
+<li>Balayage</li>
+<li>Extensions</li>
+<li>Brazilian Blowout &amp; Keratin</li>
+<li>Perms &amp; Deep Conditioning</li>
+</ul>
+</div>
+<!-- Nails Category -->
+<div class="bg-white p-8 rounded-custom shadow-sm border border-brand-rose hover:shadow-md transition-shadow">
+<div class="mb-6 flex justify-center">
+<svg class="w-12 h-12 text-brand" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg>
+</div>
+<h3 class="text-2xl font-semibold mb-6 text-center border-b border-brand-rose pb-4">Nails</h3>
+<ul class="space-y-4 text-gray-600 text-center">
+<li>Manicures &amp; Pedicures</li>
+<li>Shellac (OPI/CND)</li>
+<li>Gel Nails</li>
+<li>Acrylics</li>
+</ul>
+</div>
+<!-- Skincare Category -->
+<div class="bg-white p-8 rounded-custom shadow-sm border border-brand-rose hover:shadow-md transition-shadow">
+<div class="mb-6 flex justify-center">
+<svg class="w-12 h-12 text-brand" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg>
+</div>
+<h3 class="text-2xl font-semibold mb-6 text-center border-b border-brand-rose pb-4">Skincare &amp; More</h3>
+<ul class="space-y-4 text-gray-600 text-center">
+<li>Anti-Aging Facials</li>
+<li>Waxing</li>
+<li>Lash Extensions</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Services Grid -->
+<!-- BEGIN: Transformation Gallery -->
+<section class="py-24 bg-white" data-purpose="transformation-gallery" id="gallery">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl serif-heading text-gray-900 mb-4">Transformation Gallery</h2>
+<p class="text-gray-500 italic">Witness the artistry of our specialists</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Gallery Item 1 -->
+<div class="group relative overflow-hidden rounded-custom aspect-square">
+<img alt="Blonde Balayage Transformation" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJe2ksUV4fAdhCFs87ahz1xbujJRSoj7D5NgNfS-np3GPmjJTJqX2tE8YIID-IUwXlHV-xaimTsOXybj0OzjfCdZ-ECM6d7ygtES4RGlA3Fgw-KW38I0YTYYJCcDW6AFU4P0mBRTksB5EHBxFVtRW43VoXSG38KE38ucjk0etSEhSbb5Ud6Q7txq5ZTVbiYV1dC7c9ySqusmOi_DyWNlQb_CT3z1hZuVWYlRF7EqKRLL6c08pMDUfy4tE0lhHgZpckKcQXmiaDKqc"/>
+<div class="absolute inset-0 bg-brand/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-bold tracking-widest">SUNKISSED BALAYAGE</span>
+</div>
+</div>
+<!-- Gallery Item 2 -->
+<div class="group relative overflow-hidden rounded-custom aspect-square">
+<img alt="Elegant Updo" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnnWzGrK1cY2IEd-D9tpKPX-UXeYbxuxm7SA6LIcEWJw7TNQgTqgd1-seylf-g2180sAqG2IWpBGFZHYxZvKserQtcJ7YIboDbuqYxjIce8JdM06oSe3g-AsimDp0JeBiU9YKdB8E-OVUz8UODjrVoOCkafKB6vpruRPFAxf2-X8tn-RFpbfMd_L7yoKflbaHlXeKG-L-inUh-CZyg_xK-vkE5lGlVyRhhCgs3LxKUfIBBWZOlh5cRZrFX-Xuj-VkzdVC1OGActP8"/>
+<div class="absolute inset-0 bg-brand/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-bold tracking-widest">BRIDAL STYLING</span>
+</div>
+</div>
+<!-- Gallery Item 3 -->
+<div class="group relative overflow-hidden rounded-custom aspect-square">
+<img alt="Vibrant Red Color" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeDPeqVRsOvtkYaPy4yyUDhBbi2irItpPRDqajFLYmhsCwlUkq4D1vx4uOb729f4UpyqIPmik6YFEx_KbapojBxurPVuW4AROAIG3y_jqWPvDDHwlLUi7gBeDJvS2qhjbzg24CU89KJU_f6ylcr34RVhUPupR3amEdIQUuFKWbI8DzK6xB0BKSRpnu0EreSgJ31a85_VOx4oSERM6bTVXYaPa70Nu-3_H3XDRpUtVw5PGSemkHnntPEOtf_XvSbLoFY431FYz49XY"/>
+<div class="absolute inset-0 bg-brand/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-bold tracking-widest">VIBRANT COLOR</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Transformation Gallery -->
+<!-- BEGIN: About Section -->
+<section class="py-24 bg-brand-rose/30" data-purpose="about-section" id="about">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2">
+<img alt="Studio B Salon" class="rounded-custom shadow-xl border-4 border-white" src="https://419bcce430fece596a1d-3014a51c090a4f5454a33a3ac4c696d2.ssl.cf2.rackcdn.com/340x340/ot3yn_temp_58653188_118490_$2019_08_28_19_23_58_4446.jpg"/>
+</div>
+<div class="w-full md:w-1/2 space-y-6">
+<span class="text-brand font-bold uppercase tracking-widest">Est. 1999</span>
+<h2 class="text-5xl serif-heading text-gray-900 leading-tight">20+ Years of Excellence</h2>
+<p class="text-lg text-gray-600 leading-relaxed">
+          Located in the heart of San Clemente, Studio B Salon has been a cornerstone of beauty in Orange County for over 20 years. Owner Jennifer Keller and her team of talented stylists pride themselves on cleanliness, quality, and creating a welcoming atmosphere for every guest.
+        </p>
+<p class="text-lg text-gray-600 leading-relaxed">
+          We carry professional brands including Olaplex, Kerastase, Kevin Murphy, Redken, Pureology, and Moroccan Oil. Walk-ins welcome, with free parking, WiFi, and a relaxed vibe — we even offer beer and wine while you wait.
+        </p>
+</div>
+</div>
+</section>
+<!-- END: About Section -->
+<!-- BEGIN: Testimonials -->
+<section class="py-24 bg-white" data-purpose="testimonials">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-4xl serif-heading text-center mb-16">Kind Words from Our Clients</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Review 1 -->
+<div class="bg-brand-rose/40 p-10 rounded-custom relative">
+<div class="flex text-yellow-500 mb-4">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+</div>
+<p class="italic text-gray-700 mb-6">"Nice people, great service, comfy environment!"</p>
+<span class="font-bold text-brand">— Jim W.</span>
+</div>
+<!-- Review 2 -->
+<div class="bg-brand-rose/40 p-10 rounded-custom relative">
+<div class="flex text-yellow-500 mb-4">
+<!-- Repeated star icon for brevity, but same 5-star logic -->
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+</div>
+<p class="italic text-gray-700 mb-6">"If you want to laugh and are in the mood these ladies can be a blast of funny. If not they are just good people that do a Fantastic Job. Love it."</p>
+<span class="font-bold text-brand">— Coping</span>
+</div>
+<!-- Review 3 -->
+<div class="bg-brand-rose/40 p-10 rounded-custom relative">
+<div class="flex text-yellow-500 mb-4">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+</div>
+<p class="italic text-gray-700 mb-6">"This is the best Salon. I love going there. It is full service and very nice and clean."</p>
+<span class="font-bold text-brand">— Scott S.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Testimonials -->
+<!-- BEGIN: Contact & Booking -->
+<section class="py-24 bg-brand-light" data-purpose="contact-booking" id="booking">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div class="space-y-8">
+<h2 class="text-4xl serif-heading text-gray-900">Get in Touch</h2>
+<p class="text-gray-600 text-lg">Ready for a transformation? Fill out the form or contact us directly to schedule your appointment.</p>
+<div class="space-y-4">
+<div class="flex items-center space-x-4">
+<div class="bg-brand text-white p-3 rounded-full">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<p class="font-bold">Visit Us</p>
+<p class="text-gray-600">439 N El Camino Real, Ste D, San Clemente, CA 92672</p>
+</div>
+</div>
+<div class="flex items-center space-x-4">
+<div class="bg-brand text-white p-3 rounded-full">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<p class="font-bold">Call Us</p>
+<p class="text-gray-600"><a href="tel:+19493696643" class="hover:text-brand">(949) 369-6643</a></p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white p-10 rounded-custom shadow-lg">
+<form class="space-y-4">
+<div>
+<label class="block text-sm font-medium text-gray-700">Full Name</label>
+<input class="mt-1 block w-full border-gray-300 rounded-custom shadow-sm focus:border-brand focus:ring-brand" placeholder="Jane Doe" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700">Email Address</label>
+<input class="mt-1 block w-full border-gray-300 rounded-custom shadow-sm focus:border-brand focus:ring-brand" placeholder="jane@example.com" type="email"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700">Service Interest</label>
+<select class="mt-1 block w-full border-gray-300 rounded-custom shadow-sm focus:border-brand focus:ring-brand">
+<option>Hair Services</option>
+<option>Nail Services</option>
+<option>Skincare Services</option>
+<option>Multiple Services</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700">Message</label>
+<textarea class="mt-1 block w-full border-gray-300 rounded-custom shadow-sm focus:border-brand focus:ring-brand" placeholder="How can we help you look your best?" rows="4"></textarea>
+</div>
+<button class="w-full bg-brand text-white py-3 rounded-custom font-bold uppercase tracking-widest hover:opacity-90 transition-opacity" type="submit">Send Request</button>
+</form>
+</div>
+</div>
+</section>
+<!-- END: Contact & Booking -->
+<!-- BEGIN: Footer -->
+<footer class="bg-gray-900 text-white py-16" data-purpose="site-footer">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="space-y-6">
+<h3 class="text-2xl serif-heading font-bold text-brand">STUDIO B</h3>
+<p class="text-gray-400">Where Style Meets Serenity. Your full-service salon for hair, nails, and skincare in San Clemente since 1999.</p>
+<div class="flex space-x-4">
+<a class="text-brand hover:text-white transition-colors" href="https://www.instagram.com/studiob_salon" target="_blank">Instagram</a>
+<a class="text-brand hover:text-white transition-colors" href="https://www.facebook.com/studiobsalonsc/" target="_blank">Facebook</a>
+<a class="text-brand hover:text-white transition-colors" href="https://www.yelp.com/biz/the-studio-salon-san-clemente" target="_blank">Yelp</a>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-6 uppercase tracking-widest text-brand">Opening Hours</h4>
+<ul class="space-y-3 text-gray-400">
+<li class="flex justify-between"><span>Monday</span> <span>Closed</span></li>
+<li class="flex justify-between"><span>Tue - Sat</span> <span>9:00 AM - 6:00 PM</span></li>
+<li class="flex justify-between"><span>Sunday</span> <span>Closed</span></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-6 uppercase tracking-widest text-brand">Contact</h4>
+<ul class="space-y-3 text-gray-400">
+<li><a href="tel:+19493696643" class="hover:text-white">(949) 369-6643</a></li>
+<li><a href="mailto:studiobsalonsc@gmail.com" class="hover:text-white">studiobsalonsc@gmail.com</a></li>
+<li>439 N El Camino Real, Ste D</li>
+<li>San Clemente, CA 92672</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+      © 2026 Studio B Salon. All rights reserved. Professional Hair &amp; Beauty Services in San Clemente, CA.
+      <br/>Powered by <a href="https://etitechnology.com" class="text-brand hover:text-white">ETI Technology</a>
+    </div>
+</footer>
+<!-- END: Footer -->
+</body></html>
